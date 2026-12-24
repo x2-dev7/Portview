@@ -2,7 +2,7 @@
 
 Play a PS5, PS4 or another HDMI source on your computer through a USB capture card. Portview shows the picture in a window or full screen and sends the selected audio input to your default sound output. The preview runs locally without saving a recording.
 
-[Download the latest release](https://github.com/carlobloemer7/Portview/releases/latest)
+[Download the latest release](https://github.com/x2-dev7/Portview/releases/latest)
 
 ![Portview on macOS with the UGREEN 15389 selected for both inputs](docs/portview-macos.png)
 
@@ -74,5 +74,5 @@ The executable is in `desktop/target/release/`. Device discovery and command con
 
 ## Contributors
 
-- [carlobloemer7](https://github.com/carlobloemer7) — project owner and hardware testing
+- [x2-dev7](https://github.com/x2-dev7) — project owner and hardware testing
 - OpenAI Codex — macOS app, Rust port, tests and documentation
