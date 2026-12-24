@@ -20,6 +20,10 @@ The Windows and Linux packages require **both** `ffmpeg` and `ffplay`. Install t
 - **Windows** — Install a [Windows FFmpeg build](https://www.gyan.dev/ffmpeg/builds/) including FFplay. Extract the Portview ZIP and run `portview.exe`.
 - **Linux** — On Debian or Ubuntu, run `sudo apt install ffmpeg`. Extract the archive and run `./portview` inside the extracted folder.
 
+## Update Portview
+
+Close the preview and quit Portview. Download the package for your platform from the [latest release](https://github.com/x2-dev7/Portview/releases/latest) and replace your old app or executable. On Windows and Linux, keep any FFmpeg and FFplay files you placed beside the executable.
+
 ## Connect and play
 
 1. Connect the console's **HDMI OUT** to the card's **HDMI IN**. Plug the card into a USB data port on your computer.
@@ -71,10 +75,6 @@ cargo build --release --locked
 ```
 
 The executable is in `desktop/target/release/`. Device discovery and command construction are covered by unit tests. For a live check, confirm that moving the console selection changes the picture, check menu sounds, press **F** twice and **M** twice, then close and reopen the preview.
-
-## Linux server maintenance
-
-See the [VPS setup guide](vps/README.md) for scheduled Git sync, tested Rust dependency updates on review branches and interactive Codex CLI access.
 
 ## Contributors
 
