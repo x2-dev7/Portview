@@ -72,6 +72,10 @@ cargo build --release --locked
 
 The executable is in `desktop/target/release/`. Device discovery and command construction are covered by unit tests. For a live check, confirm that moving the console selection changes the picture, check menu sounds, press **F** twice and **M** twice, then close and reopen the preview.
 
+## Linux server maintenance
+
+See the [VPS setup guide](vps/README.md) for scheduled Git sync, tested Rust dependency updates on review branches and interactive Codex CLI access.
+
 ## Contributors
 
 - [x2-dev7](https://github.com/x2-dev7) — project owner and hardware testing
