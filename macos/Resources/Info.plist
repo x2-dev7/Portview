@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>Portview</string>
+<key>CFBundleDisplayName</key><string>Portview</string>
+<key>CFBundleExecutable</key><string>Portview</string>
+<key>CFBundleIdentifier</key><string>local.portview.viewer</string>
+<key>CFBundleIconFile</key><string>Portview</string>
+<key>CFBundleDevelopmentRegion</key><string>en</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>CFBundleShortVersionString</key><string>1.0</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSCameraUsageDescription</key><string>Portview needs camera access to display the video from your HDMI capture card.</string>
+<key>NSMicrophoneUsageDescription</key><string>Portview needs microphone access to play the audio from your selected capture input.</string>
+<key>NSHumanReadableCopyright</key><string>Portview · HDMI capture viewer</string>
+</dict></plist>
